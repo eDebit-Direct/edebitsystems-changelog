@@ -6,6 +6,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- HOOK:APPEND_TO_CHANGELOG -->
 
+# [1.48.0] - 2026-12-03
+
+## 🔥 HOT FIXES
+- Nothing in this release
+
+## 🚀 NEW FEATURES
+- Nothing in this release
+
+## 🐞 BUG FIXES
+- Nothing in this release
+
+## 🔧 SYSTEM IMPROVEMENTS
+Logout Button Responsiveness
+Trello Ticket - (https://trello.com/c/8zU1W56E)
+
+## 🧱 FEATURE IMPROVEMENTS
+Log what happens inside the MX Connect window
+Trello Ticket - (https://trello.com/c/cTSImJ7t)
+
+
+
+## 🧱 DATABASE UPDATE
+- Nothing in this release
+
 # [1.47.9] - 2026-11-20
 
 ## 🔥 HOT FIXES
