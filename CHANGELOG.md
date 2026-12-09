@@ -6,6 +6,32 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- HOOK:APPEND_TO_CHANGELOG -->
 
+# [1.48.1] - 2026-12-09
+
+## 🔥 HOT FIXES
+- Nothing in this release
+
+## 🚀 NEW FEATURES
+- Nothing in this release
+
+## 🐞 BUG FIXES
+- Nothing in this release
+
+## 🔧 SYSTEM IMPROVEMENTS
+- Nothing in this release
+
+## 🧱 FEATURE IMPROVEMENTS
+Show Incomplete Journey in Transaction Details
+Trello Ticket - (https://trello.com/c/QF70UWre)
+
+Monthly statement report name
+Trello Ticket - (https://trello.com/c/znxkyoAO)
+
+
+
+## 🧱 DATABASE UPDATE
+- Nothing in this release
+
 # [1.48.0] - 2026-12-03
 
 ## 🔥 HOT FIXES
