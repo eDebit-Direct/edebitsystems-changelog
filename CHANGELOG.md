@@ -6,6 +6,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- HOOK:APPEND_TO_CHANGELOG -->
 
+# [1.48.2] - 2026-12-09
+
+## 🔥 HOT FIXES
+- Nothing in this release
+
+## 🚀 NEW FEATURES
+- Nothing in this release
+
+## 🐞 BUG FIXES
+- Nothing in this release
+
+## 🔧 SYSTEM IMPROVEMENTS
+- Nothing in this release
+
+## 🏗️ FEATURE IMPROVEMENTS
+No checkout journey for upcoming transactions
+Trello Ticket - (https://trello.com/c/lyfQ88WB)
+
+
+
+## 🧱 DATABASE UPDATE
+- Nothing in this release
+
 # [1.48.1] - 2026-12-09
 
 ## 🔥 HOT FIXES
