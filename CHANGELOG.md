@@ -6,6 +6,37 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- HOOK:APPEND_TO_CHANGELOG -->
 
+# [1.48.6] - 2026-12-14
+
+## 🔥 HOT FIXES
+Look payment links up by token only
+Trello Ticket - (https://trello.com/c/NM7Lhtlu)
+Check the link, the amount, the captcha and the rate before a payment link is paid
+Trello Ticket - (https://trello.com/c/fmrgwPKD)
+Require a login on My Store loyalty and gallery endpoints
+Trello Ticket - (https://trello.com/c/FHfrgs0S)
+Ask every Forgot Password request for a captcha
+Trello Ticket - (https://trello.com/c/ZihQcIhK)
+Limit failed sign-in attempts per account and per IP Remove /auth/fetch_env_variables
+Trello Ticket - (https://trello.com/c/3bC7Rzwz)
+
+## 🚀 NEW FEATURES
+- Nothing in this release
+
+## 🐞 BUG FIXES
+- Nothing in this release
+
+## 🔧 SYSTEM IMPROVEMENTS
+- Nothing in this release
+
+## 🏗️ FEATURE IMPROVEMENTS
+- Nothing in this release
+
+
+
+## 🧱 DATABASE UPDATE
+- Migration to rewrites the label and tooltip of the auth_otp_requirement preference. Schema file changes in its version line only.
+
 # [1.48.5] - 2026-12-14
 
 ## 🔥 HOT FIXES
