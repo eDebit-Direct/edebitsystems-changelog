@@ -6,6 +6,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- HOOK:APPEND_TO_CHANGELOG -->
 
+# [1.48.7] - 2026-12-15
+
+## 🔥 HOT FIXES
+Stop the sign-in page replaying a rejected sign-in
+Trello Ticket - (https://trello.com/c/6rkJdhLe)
+Stop disabled users from resetting their password
+Trello Ticket - (https://trello.com/c/v8D4IRKC)
+Remove hourly payment limits and cap amounts at the merchant's per-transaction limit on payment links payment
+Trello Ticket - (https://trello.com/c/h9f7qnNw)
+Two Factor Authentication in user Add/Edit
+Trello Ticket - (https://trello.com/c/x8PxPbIm)
+
+## 🚀 NEW FEATURES
+- Nothing in this release
+
+## 🐞 BUG FIXES
+- Nothing in this release
+
+## 🔧 SYSTEM IMPROVEMENTS
+- Nothing in this release
+
+## 🏗️ FEATURE IMPROVEMENTS
+- Nothing in this release
+
+
+
+## 🧱 DATABASE UPDATE
+- Nothing in this release
+
 # [1.48.6] - 2026-12-14
 
 ## 🔥 HOT FIXES
