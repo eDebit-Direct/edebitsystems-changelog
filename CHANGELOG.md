@@ -6,6 +6,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- HOOK:APPEND_TO_CHANGELOG -->
 
+# [1.49.0] - 2026-12-16
+
+## 🔥 HOT FIXES
+- Nothing in this release
+
+## 🚀 NEW FEATURES
+- Nothing in this release
+
+## 🐞 BUG FIXES
+- Nothing in this release
+
+## 🔧 SYSTEM IMPROVEMENTS
+Refuse MX accounts whose account number failed MX validation
+Trello Ticket - (https://trello.com/c/NV9qe7Cg)
+Close MX Connect dead ends with a message instead of a dead button
+Trello Ticket - (https://trello.com/c/TUIRO0Lp)
+
+## 🏗️ FEATURE IMPROVEMENTS
+- Nothing in this release
+
+
+
+## 🧱 DATABASE UPDATE
+- Nothing in this release
+
 # [1.48.9] - 2026-12-16
 
 ## 🔥 HOT FIXES
