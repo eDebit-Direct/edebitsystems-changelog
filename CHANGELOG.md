@@ -6,6 +6,32 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- HOOK:APPEND_TO_CHANGELOG -->
 
+# [1.49.1] - 2026-12-21
+
+## 🔥 HOT FIXES
+- Nothing in this release
+
+## 🚀 NEW FEATURES
+- Nothing in this release
+
+## 🐞 BUG FIXES
+- Reports fixes
+Trello Ticket - (https://trello.com/c/CIvabOTK)
+
+## 🔧 SYSTEM IMPROVEMENTS
+- Default 2fa preference for checkout consumers
+Trello Ticket - (https://trello.com/c/CIvabOTK)
+- Disabled user error message updated
+Trello Ticket - (https://trello.com/c/OAvwSZja)
+
+## 🏗️ FEATURE IMPROVEMENTS
+- Nothing in this release
+
+
+
+## 🧱 DATABASE UPDATE
+- Nothing in this release
+
 # [1.49.0] - 2026-12-16
 
 ## 🔥 HOT FIXES
