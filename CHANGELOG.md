@@ -6,6 +6,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 <!-- HOOK:APPEND_TO_CHANGELOG -->
 
+# [1.49.4] - 2026-12-24
+
+## 🔥 HOT FIXES
+Wrong 2FA code being counted twice
+Trello Ticket - (https://trello.com/c/ETkxtHKn)
+
+## 🚀 NEW FEATURES
+- Nothing in this release
+
+## 🐞 BUG FIXES
+- Nothing in this release
+
+
+## 🔧 SYSTEM IMPROVEMENTS
+- Nothing in this release
+
+## 🏗️ FEATURE IMPROVEMENTS
+Update gateway fee email template to new payment notification design
+Trello Ticket - (https://trello.com/c/AH3Dpj3X)
+
+
+
+## 🧱 DATABASE UPDATE
+- Nothing in this release
+
 # [1.49.3] - 2026-12-23
 
 ## 🔥 HOT FIXES
